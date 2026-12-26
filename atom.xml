@@ -4,9 +4,17 @@
   <subtitle>坐看日月行, 细数千帆过</subtitle>
   <link href="https://ziyu-xu.github.io/atom.xml" rel="self"/>
   <link href="https://ziyu-xu.github.io/"/>
-  <updated>2026-12-23T02:15:55.723Z</updated>
+  <updated>2026-12-26T03:55:27.873Z</updated>
   <id>https://ziyu-xu.github.io/</id>
   <author><name>Ziyu-Xu</name></author>
+  <entry>
+    <title>GI 7.3 幽境危战</title>
+    <link href="https://ziyu-xu.github.io/2026/12/26/GI-7-3-幽境危战/"/>
+    <id>https://ziyu-xu.github.io/2026/12/26/GI-7-3-幽境危战/</id>
+    <published>2026-12-26T03:55:00.000Z</published>
+    <updated>2026-12-26T03:55:27.873Z</updated>
+    <summary>N6血量上调，以后应该是看不了N6了，就打打N5摸一下轴好了</summary>
+  </entry>
   <entry>
     <title>GI 12月 深境螺旋</title>
     <link href="https://ziyu-xu.github.io/2026/12/23/GI-12月-深境螺旋/"/>
@@ -238,13 +246,5 @@
     <published>2025-06-13T19:03:38.000Z</published>
     <updated>2026-07-21T08:05:52.144Z</updated>
     <summary>GI screenshots taken in PS5</summary>
-  </entry>
-  <entry>
-    <title>Article Summary 2025-05-24</title>
-    <link href="https://ziyu-xu.github.io/2025/05/26/Article-Summary-5-24-25/"/>
-    <id>https://ziyu-xu.github.io/2025/05/26/Article-Summary-5-24-25/</id>
-    <published>2025-05-26T03:08:51.000Z</published>
-    <updated>2026-07-11T06:27:43.825Z</updated>
-    <summary>Article title TOM20-driven E3 ligase recruitment regulates mitochondrial dynamics through PLD6 TOM20 drives FEM1B anchoring mitochondria to recruit PLD6 for mitochondria fusion Journal Nature Chemical</summary>
   </entry>
 </feed>
